@@ -8,7 +8,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.login_firebase"
+    namespace = "com.example.p8_pml"
     compileSdk = 37 
     ndkVersion = flutter.ndkVersion
 
