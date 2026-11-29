@@ -107,6 +107,18 @@ class NotificationService {
     }
   }
 
+  /// Subscribe ke topic tertentu (Tugas 2)
+  static Future<void> subscribeTopic(String topic) async {
+    await _messaging.subscribeToTopic(topic);
+    debugPrint('[FCM] Subscribed ke topic: $topic');
+  }
+
+  /// Unsubscribe dari topic tertentu (Tugas 2)
+  static Future<void> unsubscribeTopic(String topic) async {
+    await _messaging.unsubscribeFromTopic(topic);
+    debugPrint('[FCM] Unsubscribed dari topic: $topic');
+  }
+
   /// Menampilkan notifikasi saat aplikasi di FOREGROUND.
   /// Android TIDAK menampilkan notifikasi FCM secara otomatis
   /// jika aplikasi sedang dibuka, jadi kita tampilkan sendiri.
@@ -160,4 +172,3 @@ class NotificationService {
     }
   }
 }
-
